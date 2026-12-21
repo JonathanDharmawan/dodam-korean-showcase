@@ -1,0 +1,1189 @@
+﻿[
+    {
+        "kind":  "conjugation",
+        "lemma":  "가볍다",
+        "pos":  "adjective",
+        "register":  "banmal",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "가벼웠어",
+        "confidence":  "certain",
+        "why":  "ㅂ-irregular: ㅂ→우 before vowel, 가볍+었 → 가벼웠; banmal past -었어"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "아름답다",
+        "pos":  "adjective",
+        "register":  "hapsyo",
+        "slot":  "question",
+        "honorific":  false,
+        "expected":  "아름답습니까",
+        "confidence":  "certain",
+        "why":  "ㅂ-irregular stems keep ㅂ before consonant-initial -습니까; buggy engines emit 아름다웁니까"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "눕다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "imperative",
+        "honorific":  true,
+        "expected":  "누우세요",
+        "confidence":  "certain",
+        "why":  "ㅂ→우 before 으-initial honorific: 눕+으세요 → 누우세요 (not 눕으세요/누세요)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "굽다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "구울 거예요",
+        "confidence":  "certain",
+        "why":  "roast-굽다 is ㅂ-irregular: 굽+을 → 구울 (bend-굽다 homograph is regular — class lookup trap)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "입다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "입었어요",
+        "confidence":  "certain",
+        "why":  "regular-ㅂ trap: no ㅂ→우 (not 이워요-class); 입+었어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "뽑다",
+        "pos":  "verb",
+        "register":  "banmal",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "뽑을 거야",
+        "confidence":  "certain",
+        "why":  "regular-ㅂ trap before -(으)ㄹ: 뽑을, not 뽀울"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "좁다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "좁아요",
+        "confidence":  "certain",
+        "why":  "regular-ㅂ adjective (unlike 무겁다-class): 좁+아요, not 조워요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "알아듣다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "알아들었어요",
+        "confidence":  "certain",
+        "why":  "compound inherits ㄷ-irregular of 듣다: ㄷ→ㄹ before vowel"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "깨닫다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "깨달았어요",
+        "confidence":  "certain",
+        "why":  "ㄷ→ㄹ plus ㅏ-harmony from 닫: 깨달았- (not 깨닫았/깨달었)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "싣다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "실어요",
+        "confidence":  "certain",
+        "why":  "ㄷ-irregular: 싣+어 → 실어"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "닫다",
+        "pos":  "verb",
+        "register":  "banmal",
+        "slot":  "imperative",
+        "honorific":  false,
+        "expected":  "닫아",
+        "expectedVariants":  [
+                                 "닫아라"
+                             ],
+        "confidence":  "certain",
+        "why":  "regular-ㄷ trap: ㄷ retained before vowel (not 달아); 해체 -아 / spoken 해라체 -아라 both standard"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "얻다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "얻을 겁니다",
+        "expectedVariants":  [
+                                 "얻을 것입니다"
+                             ],
+        "confidence":  "certain",
+        "why":  "regular-ㄷ trap before -(으)ㄹ: 얻을 (not 얼을); hapsyo future 겁니다/것입니다"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "걷다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "question",
+        "honorific":  true,
+        "expected":  "걸으세요",
+        "confidence":  "certain",
+        "why":  "ㄷ→ㄹ before 으-initial -(으)시-: 걷+으세요 → 걸으세요 (walk-걷다; roll-up 걷다 homograph is regular)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "듣다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "question",
+        "honorific":  true,
+        "expected":  "들으십니까",
+        "confidence":  "certain",
+        "why":  "ㄷ→ㄹ before honorific 으시 then hapsyo question: 들으십니까 (not 듣으십니까)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "붓다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "부어요",
+        "confidence":  "certain",
+        "why":  "ㅅ-irregular: ㅅ drops but hiatus is NOT contracted — 부어요, never 붜요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "잇다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "이었어요",
+        "confidence":  "certain",
+        "why":  "ㅅ-irregular blocks 이+었→였 contraction: 이었어요, not 였어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "씻다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "씻었어요",
+        "confidence":  "certain",
+        "why":  "regular-ㅅ trap: ㅅ retained (not 씨었어요)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "고르다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "골라요",
+        "confidence":  "certain",
+        "why":  "르-irregular with ㅗ-harmony: 고르+아 → 골라"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "자르다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "잘랐어요",
+        "confidence":  "certain",
+        "why":  "르-irregular past: 자르+았 → 잘랐"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "서두르다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "서둘러요",
+        "confidence":  "certain",
+        "why":  "3-syllable 르-irregular: 서두르+어 → 서둘러 (harmony from 두, dark vowel → 러)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "게으르다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "게을러요",
+        "confidence":  "certain",
+        "why":  "르-irregular adjective: 게으르+어 → 게을러"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "따르다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "따라요",
+        "confidence":  "certain",
+        "why":  "으-REGULAR 르-stem trap: plain ㅡ-drop, 따라요 — a 르-irregular engine wrongly yields 딸라요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "치르다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "치렀어요",
+        "confidence":  "certain",
+        "why":  "으-regular 르-stem: 치르+었 → 치렀 (not 칠렀어요)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "놀다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "놉니다",
+        "confidence":  "certain",
+        "why":  "ㄹ-final drops before -ㅂ니다: 놉니다, never 놀습니다"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "열다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "imperative",
+        "honorific":  false,
+        "expected":  "여십시오",
+        "confidence":  "certain",
+        "why":  "ㄹ drops before ㅅ of -(으)십시오 and takes no 으: 여십시오, not 열으십시오"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "팔다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "question",
+        "honorific":  true,
+        "expected":  "파세요",
+        "confidence":  "certain",
+        "why":  "ㄹ drops before honorific -시-: 파세요, not 팔으세요/파으세요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "살다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  true,
+        "expected":  "사세요",
+        "confidence":  "certain",
+        "why":  "ㄹ-drop before -시-: 사세요; also must NOT lexically replace (계시다 belongs to 있다, not 살다)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "멀다",
+        "pos":  "adjective",
+        "register":  "hapsyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "멉니다",
+        "confidence":  "certain",
+        "why":  "ㄹ-final adjective in hapsyo: 멉니다, not 멀습니다"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "멀다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "imperative",
+        "honorific":  false,
+        "expected":  "NULL",
+        "confidence":  "certain",
+        "why":  "adjectives have no imperative — cell must be un-conjugable per D0 spec"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "파랗다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "파랬어요",
+        "confidence":  "certain",
+        "why":  "ㅎ-irregular past: ㅎ drops and 아+았 fuses to ㅐ+ㅆ → 파랬- (not 파랗았/파래었)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "까맣다",
+        "pos":  "adjective",
+        "register":  "hapsyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "까맣습니다",
+        "confidence":  "certain",
+        "why":  "ㅎ-irregular keeps ㅎ before consonant-initial -습니다 (change only before vowel/으)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "빨갛다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "빨갈 거예요",
+        "confidence":  "certain",
+        "why":  "ㅎ-irregular before -(으)ㄹ: ㅎ drops, ㄹ attaches — 빨갈 (cf. 그럴/어떨), not 빨갛을"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "놓다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "놓았어요",
+        "expectedVariants":  [
+                                 "놨어요"
+                             ],
+        "confidence":  "certain",
+        "why":  "ㅎ-REGULAR trap: ㅎ retained (not 노았/놨 only); contraction 놓아→놔 is standard (맞춤법 35항), so 놨어요 must also pass"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "낳다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "낳아요",
+        "confidence":  "certain",
+        "why":  "ㅎ-regular: 낳아요 — an over-eager ㅎ/ㅅ engine yields 나아요, which is 낫다\u0027s form"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "넣다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "imperative",
+        "honorific":  true,
+        "expected":  "넣으세요",
+        "confidence":  "certain",
+        "why":  "ㅎ-regular keeps ㅎ before 으: 넣으세요, not 너세요/넣세요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "슬프다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "슬퍼요",
+        "confidence":  "certain",
+        "why":  "ㅡ-drop with harmony from preceding syllable 슬 (non-ㅏ/ㅗ) → 어: 슬퍼요, not 슬파요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "기쁘다",
+        "pos":  "adjective",
+        "register":  "banmal",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "기뻐",
+        "confidence":  "certain",
+        "why":  "ㅡ-drop, 기 (ㅣ) → dark-vowel 어: 기뻐"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "아프다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "아팠어요",
+        "confidence":  "certain",
+        "why":  "ㅡ-drop with ㅏ-harmony from 아: 아프+았 → 아팠"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "아프다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  true,
+        "expected":  "편찮으세요",
+        "confidence":  "certain",
+        "why":  "lexical honorific replacement 아프다→편찮으시다 (spec\u0027d): 편찮으세요, not 아프세요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "듣다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "propositive",
+        "honorific":  true,
+        "expected":  "NULL",
+        "confidence":  "certain",
+        "why":  "honorific propositive is out of D0 scope — must be NULL even though plain 들어요/듣자 exist"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "건너다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "건너요",
+        "confidence":  "certain",
+        "why":  "ㅓ-final stem + -어요 haplologizes obligatorily: 건너요, never *건너어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "내다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "내요",
+        "expectedVariants":  [
+                                 "내어요"
+                             ],
+        "confidence":  "certain",
+        "why":  "ㅐ + -어 contraction is optional (맞춤법 §34 붙임1): 내요 and 내어요 both standard"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "쉬다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "쉬어요",
+        "confidence":  "certain",
+        "why":  "ㅟ + -어 never contracts in standard orthography — 쉬어요, not *셔요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "바꾸다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "바꿔요",
+        "expectedVariants":  [
+                                 "바꾸어요"
+                             ],
+        "confidence":  "certain",
+        "why":  "ㅜ + 어 → ㅝ contraction optional (§35): 바꿔요 canonical, 바꾸어요 also standard"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "지다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "져요",
+        "confidence":  "certain",
+        "why":  "ㅣ + 어 → ㅕ (§36): 져요; surface 지어요 is 짓다\u0027s output, not the standard form of 지다"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "일하다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "일했습니다",
+        "expectedVariants":  [
+                                 "일하였습니다"
+                             ],
+        "confidence":  "certain",
+        "why":  "하다-fusion past in hapsyo: 하였습니다 is the full form, 했습니다 the standard contraction (§34 붙임2)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "피곤하다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "피곤했어요",
+        "expectedVariants":  [
+                                 "피곤하였어요"
+                             ],
+        "confidence":  "certain",
+        "why":  "Adjective 하다 past: 피곤했어요, with fully standard uncontracted 피곤하였어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "깨끗하다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "imperative",
+        "honorific":  false,
+        "expected":  "NULL",
+        "confidence":  "certain",
+        "why":  "Adjectives take no imperative; D0 spec requires NULL for this cell"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "좋아하다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "좋아할 거예요",
+        "confidence":  "certain",
+        "why":  "Future -(으)ㄹ 거예요 on vowel stem: 좋아할 거예요 (거예요, never *거에요)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "되다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  false,
+        "expected":  "돼요",
+        "expectedVariants":  [
+                                 "되어요"
+                             ],
+        "confidence":  "certain",
+        "why":  "ㅚ + 어 contraction optional (§35 붙임2): 돼요 and 되어요 must both pass"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "되다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "됐어요",
+        "expectedVariants":  [
+                                 "되었어요"
+                             ],
+        "confidence":  "certain",
+        "why":  "됐어요 is the standard contraction of 되었어요; both are correct"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "되다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "될 거예요",
+        "confidence":  "certain",
+        "why":  "Future takes bare stem + ㄹ with no 어-fusion: 될 거예요, never *됄/*돼ㄹ 거예요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "마시다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "마셨습니다",
+        "confidence":  "certain",
+        "why":  "ㅣ + 었 → 셨 before -습니다: 마셨습니다"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "돕다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "도왔어요",
+        "confidence":  "certain",
+        "why":  "ㅂ-irregular 돕/곱 uniquely take -와 (§18): 도왔어요, not *도웠어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "짓다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "지었어요",
+        "confidence":  "certain",
+        "why":  "ㅅ-irregular drops ㅅ but the resulting 지+었 never contracts: 지었어요, not *졌어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "듣다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "들었어요",
+        "confidence":  "certain",
+        "why":  "ㄷ→ㄹ before vowel-initial suffix: 들었어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "쓰다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "썼어요",
+        "confidence":  "certain",
+        "why":  "으-deletion + 어 on monosyllabic stem: 써 → 썼어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "예쁘다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "예뻤어요",
+        "confidence":  "certain",
+        "why":  "으-deletion with non-ㅏ/ㅗ preceding vowel → 어: 예뻐 → 예뻤어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "그렇다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "그랬어요",
+        "confidence":  "certain",
+        "why":  "ㅎ-irregular: 그렇 + 어 → 그래 → 그랬어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "노랗다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  false,
+        "expected":  "노랬어요",
+        "confidence":  "certain",
+        "why":  "ㅎ-irregular colour adjective: 노랗 + 았 → 노랬어요 (cf. 까맸다, 하얬다)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "만들다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "만들 거예요",
+        "confidence":  "certain",
+        "why":  "ㄹ-stem supplies its own ㄹ: 만들 거예요, never *만들을 거예요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "듣다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "들을 거예요",
+        "confidence":  "certain",
+        "why":  "ㄷ-irregular mutates then takes vowel-initial -을: 들을 거예요, not *들 거예요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "짓다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "지을 거예요",
+        "confidence":  "certain",
+        "why":  "ㅅ-drop then -을: 지을 거예요, not *질 거예요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "돕다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "도울 거예요",
+        "confidence":  "certain",
+        "why":  "ㅂ→우 then ㄹ: 도울 거예요, not *돌 거예요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "그렇다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "그럴 거예요",
+        "confidence":  "certain",
+        "why":  "ㅎ drops before ㄹ: 그럴 거예요 (adjective future = conjecture, in scope)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "아프다",
+        "pos":  "adjective",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  false,
+        "expected":  "아플 거예요",
+        "confidence":  "certain",
+        "why":  "No 어/아 follows, so no 으-deletion: 아플 거예요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "읽다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  true,
+        "expected":  "읽으세요",
+        "confidence":  "certain",
+        "why":  "Consonant stem takes -으세요: 읽으세요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "만들다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  true,
+        "expected":  "만드세요",
+        "confidence":  "certain",
+        "why":  "ㄹ drops before -(으)시-: 만들 → 만드시 → 만드세요, never *만들으세요/*만들세요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "듣다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  true,
+        "expected":  "들으세요",
+        "confidence":  "certain",
+        "why":  "ㄷ→ㄹ before 으시: 들으세요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "쓰다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "present",
+        "honorific":  true,
+        "expected":  "쓰세요",
+        "confidence":  "certain",
+        "why":  "-세요 has no 어/아 so no 으-deletion: 쓰세요, not *써세요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "만들다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  true,
+        "expected":  "만드셨어요",
+        "confidence":  "certain",
+        "why":  "ㄹ-drop + 시+었 → 셨: 만드셨어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "듣다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "question",
+        "honorific":  true,
+        "expected":  "들으십니까",
+        "confidence":  "probable",
+        "why":  "Honorific present question: 들으시- + -ㅂ니까 → 들으십니까 (form is textbook; slot-mapping of question+honorific worth adjudication)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "먹다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "future",
+        "honorific":  true,
+        "expected":  "드실 거예요",
+        "confidence":  "certain",
+        "why":  "Lexical replacement 먹다→드시다 then ㄹ: 드실 거예요, never *먹으실 거예요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "자다",
+        "pos":  "verb",
+        "register":  "haeyo",
+        "slot":  "past",
+        "honorific":  true,
+        "expected":  "주무셨어요",
+        "confidence":  "certain",
+        "why":  "Lexical replacement 자다→주무시다 + 었: 주무셨어요, never *자셨어요"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "있다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "past",
+        "honorific":  true,
+        "expected":  "계셨습니다",
+        "confidence":  "certain",
+        "why":  "Lexical replacement 있다→계시다: 계셨습니다, never *있으셨습니다"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "만들다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "question",
+        "honorific":  false,
+        "expected":  "만듭니까",
+        "confidence":  "certain",
+        "why":  "ㄹ drops before ㅂ: 만듭니까, never *만들습니까"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "듣다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "question",
+        "honorific":  false,
+        "expected":  "듣습니까",
+        "confidence":  "certain",
+        "why":  "ㄷ-irregular is vowel-conditioned only: 듣습니까, not *들습니까"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "만들다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "propositive",
+        "honorific":  false,
+        "expected":  "만듭시다",
+        "confidence":  "certain",
+        "why":  "ㄹ-drop before -ㅂ시다: 만듭시다 (cf. 삽시다, 놉시다)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "듣다",
+        "pos":  "verb",
+        "register":  "hapsyo",
+        "slot":  "propositive",
+        "honorific":  false,
+        "expected":  "들읍시다",
+        "confidence":  "probable",
+        "why":  "ㄷ→ㄹ before vowel-initial -읍시다: 들읍시다 (standard but rare; worth adjudication)"
+    },
+    {
+        "kind":  "conjugation",
+        "lemma":  "만들다",
+        "pos":  "verb",
+        "register":  "banmal",
+        "slot":  "propositive",
+        "honorific":  false,
+        "expected":  "만들자",
+        "confidence":  "certain",
+        "why":  "-자 attaches to the plain stem; no ㄹ-drop before ㅈ: 만들자"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "제가 먼저 갈게요.",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "-(으)ㄹ게요 promissive is a polite 해요체 final ending a plain -어요 table misses"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "아까 다 말했잖아요.",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "-잖아요 shared-knowledge ending is 해요체"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "어제 그 사람을 봤더라고요.",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "retrospective -더라고요 is a polite final ending — literal \u0027라고요\u0027 substring must NOT trigger abstain_quoted"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "내일은 비가 올걸요.",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "-(으)ㄹ걸요 supposition is 해요체 polite"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "그곳이 여기서 먼가요?",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "adjective interrogative -(으)ㄴ가요 (멀다 with ㄹ-drop → 먼가요) is 해요체"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "할머니, 어디 가세요?",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "-세요 = honorific -시- + -어요; honorific overlay does not change the 해요체 register"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "할아버지도 내일 오실 거예요.",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "-(으)실 거예요 = honorific future in 해요체"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "저도 같이 갈래요.",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "volitional -(으)ㄹ래요 (ㄹ present: 갈래요) is NOT the quotative -래요 — spec carve-out"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "요즘은 다들 그래요.",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "그래요 = 그렇다 (ㅎ-irregular) + -어요, a -래요 lookalike that is not quotative"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "저는 그 사람 잘 몰라요.",
+        "expected":  "haeyo",
+        "confidence":  "certain",
+        "why":  "몰라요 = 모르다 (르-irregular) + -아요; final -라요 is not quotative -라고요/-래요"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "선생님께서 먼저 들어가십니다.",
+        "expected":  "hapsyo",
+        "confidence":  "certain",
+        "why":  "-십니다 = honorific -시- + -ㅂ니다; register is 합쇼체 regardless of honorific"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "이 자리에 앉아도 됩니까?",
+        "expected":  "hapsyo",
+        "confidence":  "certain",
+        "why":  "-ㅂ니까 formal interrogative is 합쇼체"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "여기에 성함을 적으십시오.",
+        "expected":  "hapsyo",
+        "confidence":  "certain",
+        "why":  "-(으)십시오 formal imperative is 합쇼체 (distinct from 하오체 -(으)시오)"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "이제 다 같이 시작합시다.",
+        "expected":  "hapsyo",
+        "confidence":  "certain",
+        "why":  "-(으)ㅂ시다 formal propositive is 합쇼체"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "너도 이미 알잖아.",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "bare -잖아 without 요 is 해체 banmal"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "나 지금 좀 바쁜데.",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "trailing -(으)ㄴ데 without 요 is 해체 banmal"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "나 내일 시험 있거든.",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "bare -거든 without 요 is 해체 banmal"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "걔가 어제 많이 울더라.",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "retrospective -더라 is spoken 해라체/banmal"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "밥은 챙겨 먹었냐?",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "-냐 interrogative is banmal — and must not be confused with quotative -냐고"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "식기 전에 빨리 먹어라.",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "-어라 imperative is spoken 해라체, counted as banmal per D0 scope"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "이번엔 내가 살게.",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "bare -(으)ㄹ게 without 요 is banmal (spec NOTE)"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "우리 내일 다시 만날까?",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "bare -(으)ㄹ까 without 요 is banmal (spec NOTE)"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "걔는 벌써 도착했을걸.",
+        "expected":  "banmal",
+        "confidence":  "probable",
+        "why":  "bare -(으)ㄹ걸 is a 해체 supposition ending (표준국어대사전) — banmal, though not in the grader\u0027s enumerated list; worth adjudication"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "어제 보니까 꽤 춥더라고.",
+        "expected":  "banmal",
+        "confidence":  "probable",
+        "why":  "bare retrospective -더라고 is a 해체 ending — the final \u0027라고\u0027 substring must not be read as quotative; worth adjudication"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "너 지금 갈래?",
+        "expected":  "banmal",
+        "confidence":  "certain",
+        "why":  "volitional bare -(으)ㄹ래 (ㄹ present) is banmal, not quotative -래"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "민수도 내일 온다.",
+        "expected":  "ambiguous_written",
+        "confidence":  "certain",
+        "why":  "bare -ㄴ다 declarative is the written/plain style → ambiguous_written per spec (minimal pair with 온대)"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "오늘따라 하늘이 맑다.",
+        "expected":  "ambiguous_written",
+        "confidence":  "certain",
+        "why":  "adjective bare -다 (dictionary/plain form as predicate) → ambiguous_written"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "민수도 내일 온대.",
+        "expected":  "abstain_quoted",
+        "confidence":  "certain",
+        "why":  "-대 = contracted -ㄴ다고 해 quotative → abstain (minimal pair with 온다)"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "저 진짜 몰랐다고요.",
+        "expected":  "abstain_quoted",
+        "confidence":  "certain",
+        "why":  "sentence-final quotative -다고요 → abstain"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "민수가 내일 같이 가재.",
+        "expected":  "abstain_quoted",
+        "confidence":  "certain",
+        "why":  "-재 = contracted -자고 해 (reported suggestion) → abstain"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "엄마가 언제 오냬.",
+        "expected":  "abstain_quoted",
+        "confidence":  "certain",
+        "why":  "-냬 = contracted -냐고 해 (reported question) → abstain"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "선생님이 먼저 가래요.",
+        "expected":  "abstain_quoted",
+        "confidence":  "certain",
+        "why":  "가래요 (no ㄹ: 가+래요) = contracted -라고 해요 reported command, NOT volitional 갈래요 → abstain"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "이따가 같이 밥 먹자고.",
+        "expected":  "abstain_quoted",
+        "confidence":  "certain",
+        "why":  "sentence-final -자고 (reported/restated suggestion) → abstain"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "지금 바로 하라고요?",
+        "expected":  "abstain_quoted",
+        "confidence":  "certain",
+        "why":  "sentence-final quotative -라고요 (echoed command) → abstain"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "이 문은 당기시오.",
+        "expected":  "hao_reception",
+        "confidence":  "certain",
+        "why":  "-(으)시오 signage imperative is 하오체 → reception-only verdict"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "전시품에 손대지 마시오.",
+        "expected":  "hao_reception",
+        "confidence":  "certain",
+        "why":  "-지 마시오 (말다 + -시오) prohibition signage is 하오체; 마시오 here is not the verb 마시다"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "아침을 먹고",
+        "expected":  "no_match",
+        "confidence":  "certain",
+        "why":  "-고 is a connective, not a sentence-final ending — grader must not classify a clause fragment"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "따뜻한 커피 한 잔",
+        "expected":  "no_match",
+        "confidence":  "certain",
+        "why":  "bare noun phrase with no predicate — nothing to classify"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "See you tomorrow",
+        "expected":  "no_match",
+        "confidence":  "certain",
+        "why":  "English input, no Korean ending — must abstain, never guess"
+    },
+    {
+        "kind":  "register",
+        "sentence":  "그게 무슨 노래요?",
+        "expected":  "no_match",
+        "confidence":  "probable",
+        "why":  "노래요 = noun 노래 + polite particle 요 (copula fragment, out of D0 scope) — a -래요 lookalike that is neither quotative nor a verbal ending; worth adjudication"
+    }
+]

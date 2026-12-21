@@ -1,0 +1,7342 @@
+{
+ "source": "439-form verification corpus (the D2a machine gate replacing the hand-checked 500-form corpus): every oracle-blind engine surface — the 15 trainer endings x 16-lemma irregular battery, the honorific overlay, and the 24 aux compositions — verified 2026-08-28 by 18 INDEPENDENT blind generators (descriptions only, no engine output). Agreement 438/439; the 1 mismatch adjudicated as the documented -자-propositive design difference. corpus.test.ts replays every spec against the live engine.",
+ "items": [
+  {
+   "idx": 0,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "가서",
+   "variants": [
+    "가서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 1,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "가야",
+   "variants": [
+    "가야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 2,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "가니까",
+   "variants": [
+    "가니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 3,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "가지만",
+   "variants": [
+    "가지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 4,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "가면서",
+   "variants": [
+    "가면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 5,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "가다가",
+   "variants": [
+    "가다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 6,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "가게",
+   "variants": [
+    "가게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 7,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "가러",
+   "variants": [
+    "가러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 8,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "가려고",
+   "variants": [
+    "가려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 9,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "가거나",
+   "variants": [
+    "가거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 10,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "가지",
+   "variants": [
+    "가지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 11,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "가던",
+   "variants": [
+    "가던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 12,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "가는",
+   "variants": [
+    "가는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 13,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "간",
+   "variants": [
+    "간"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 14,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "가는데",
+   "variants": [
+    "가는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 15,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "먹어서",
+   "variants": [
+    "먹어서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 16,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "먹어야",
+   "variants": [
+    "먹어야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 17,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "먹으니까",
+   "variants": [
+    "먹으니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 18,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "먹지만",
+   "variants": [
+    "먹지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 19,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "먹으면서",
+   "variants": [
+    "먹으면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 20,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "먹다가",
+   "variants": [
+    "먹다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 21,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "먹게",
+   "variants": [
+    "먹게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 22,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "먹으러",
+   "variants": [
+    "먹으러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 23,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "먹으려고",
+   "variants": [
+    "먹으려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 24,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "먹거나",
+   "variants": [
+    "먹거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 25,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "먹지",
+   "variants": [
+    "먹지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 26,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "먹던",
+   "variants": [
+    "먹던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 27,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "먹는",
+   "variants": [
+    "먹는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 28,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "먹은",
+   "variants": [
+    "먹은"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 29,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "먹는데",
+   "variants": [
+    "먹는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 30,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "해서",
+   "variants": [
+    "해서",
+    "하여서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 31,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "해야",
+   "variants": [
+    "해야",
+    "하여야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 32,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "하니까",
+   "variants": [
+    "하니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 33,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "하지만",
+   "variants": [
+    "하지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 34,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "하면서",
+   "variants": [
+    "하면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 35,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "하다가",
+   "variants": [
+    "하다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 36,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "하게",
+   "variants": [
+    "하게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 37,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "하러",
+   "variants": [
+    "하러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 38,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "하려고",
+   "variants": [
+    "하려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 39,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "하거나",
+   "variants": [
+    "하거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 40,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "하지",
+   "variants": [
+    "하지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 41,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "하던",
+   "variants": [
+    "하던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 42,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "하는",
+   "variants": [
+    "하는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 43,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "한",
+   "variants": [
+    "한"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 44,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "하는데",
+   "variants": [
+    "하는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 45,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "도와서",
+   "variants": [
+    "도와서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 46,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "도와야",
+   "variants": [
+    "도와야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 47,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "도우니까",
+   "variants": [
+    "도우니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 48,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "돕지만",
+   "variants": [
+    "돕지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 49,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "도우면서",
+   "variants": [
+    "도우면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 50,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "돕다가",
+   "variants": [
+    "돕다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 51,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "돕게",
+   "variants": [
+    "돕게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 52,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "도우러",
+   "variants": [
+    "도우러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 53,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "도우려고",
+   "variants": [
+    "도우려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 54,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "돕거나",
+   "variants": [
+    "돕거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 55,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "돕지",
+   "variants": [
+    "돕지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 56,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "돕던",
+   "variants": [
+    "돕던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 57,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "돕는",
+   "variants": [
+    "돕는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 58,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "도운",
+   "variants": [
+    "도운"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 59,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "돕는데",
+   "variants": [
+    "돕는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 60,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "들어서",
+   "variants": [
+    "들어서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 61,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "들어야",
+   "variants": [
+    "들어야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 62,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "들으니까",
+   "variants": [
+    "들으니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 63,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "듣지만",
+   "variants": [
+    "듣지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 64,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "들으면서",
+   "variants": [
+    "들으면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 65,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "듣다가",
+   "variants": [
+    "듣다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 66,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "듣게",
+   "variants": [
+    "듣게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 67,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "들으러",
+   "variants": [
+    "들으러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 68,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "들으려고",
+   "variants": [
+    "들으려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 69,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "듣거나",
+   "variants": [
+    "듣거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 70,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "듣지",
+   "variants": [
+    "듣지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 71,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "듣던",
+   "variants": [
+    "듣던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 72,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "듣는",
+   "variants": [
+    "듣는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 73,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "들은",
+   "variants": [
+    "들은"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 74,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "듣는데",
+   "variants": [
+    "듣는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 75,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "지어서",
+   "variants": [
+    "지어서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 76,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "지어야",
+   "variants": [
+    "지어야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 77,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "지으니까",
+   "variants": [
+    "지으니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 78,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "짓지만",
+   "variants": [
+    "짓지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 79,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "지으면서",
+   "variants": [
+    "지으면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 80,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "짓다가",
+   "variants": [
+    "짓다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 81,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "짓게",
+   "variants": [
+    "짓게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 82,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "지으러",
+   "variants": [
+    "지으러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 83,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "지으려고",
+   "variants": [
+    "지으려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 84,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "짓거나",
+   "variants": [
+    "짓거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 85,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "짓지",
+   "variants": [
+    "짓지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 86,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "짓던",
+   "variants": [
+    "짓던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 87,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "짓는",
+   "variants": [
+    "짓는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 88,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "지은",
+   "variants": [
+    "지은"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 89,
+   "lemma": "짓다",
+   "pos": "verb",
+   "description": "짓다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "짓는데",
+   "variants": [
+    "짓는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 90,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "몰라서",
+   "variants": [
+    "몰라서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 91,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "몰라야",
+   "variants": [
+    "몰라야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 92,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "모르니까",
+   "variants": [
+    "모르니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 93,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "모르지만",
+   "variants": [
+    "모르지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 94,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "모르면서",
+   "variants": [
+    "모르면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 95,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "모르다가",
+   "variants": [
+    "모르다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 96,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "모르게",
+   "variants": [
+    "모르게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 97,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "모르러",
+   "variants": [
+    "모르러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 98,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "모르려고",
+   "variants": [
+    "모르려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 99,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "모르거나",
+   "variants": [
+    "모르거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 100,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "모르지",
+   "variants": [
+    "모르지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 101,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "모르던",
+   "variants": [
+    "모르던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 102,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "모르는",
+   "variants": [
+    "모르는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 103,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "모른",
+   "variants": [
+    "모른"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 104,
+   "lemma": "모르다",
+   "pos": "verb",
+   "description": "모르다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "모르는데",
+   "variants": [
+    "모르는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 105,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "살아서",
+   "variants": [
+    "살아서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 106,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "살아야",
+   "variants": [
+    "살아야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 107,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "사니까",
+   "variants": [
+    "사니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 108,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "살지만",
+   "variants": [
+    "살지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 109,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "살면서",
+   "variants": [
+    "살면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 110,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "살다가",
+   "variants": [
+    "살다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 111,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "살게",
+   "variants": [
+    "살게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 112,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "살러",
+   "variants": [
+    "살러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 113,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "살려고",
+   "variants": [
+    "살려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 114,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "살거나",
+   "variants": [
+    "살거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 115,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "살지",
+   "variants": [
+    "살지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 116,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "살던",
+   "variants": [
+    "살던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 117,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "사는",
+   "variants": [
+    "사는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 118,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "산",
+   "variants": [
+    "산"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 119,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "사는데",
+   "variants": [
+    "사는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 120,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "써서",
+   "variants": [
+    "써서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 121,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "써야",
+   "variants": [
+    "써야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 122,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "쓰니까",
+   "variants": [
+    "쓰니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 123,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "쓰지만",
+   "variants": [
+    "쓰지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 124,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "쓰면서",
+   "variants": [
+    "쓰면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 125,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "쓰다가",
+   "variants": [
+    "쓰다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 126,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "쓰게",
+   "variants": [
+    "쓰게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 127,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "쓰러",
+   "variants": [
+    "쓰러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 128,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "쓰려고",
+   "variants": [
+    "쓰려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 129,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "쓰거나",
+   "variants": [
+    "쓰거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 130,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "쓰지",
+   "variants": [
+    "쓰지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 131,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "쓰던",
+   "variants": [
+    "쓰던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 132,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "쓰는",
+   "variants": [
+    "쓰는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 133,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "쓴",
+   "variants": [
+    "쓴"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 134,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "쓰는데",
+   "variants": [
+    "쓰는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 135,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "퍼서",
+   "variants": [
+    "퍼서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 136,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "퍼야",
+   "variants": [
+    "퍼야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 137,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "푸니까",
+   "variants": [
+    "푸니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 138,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "푸지만",
+   "variants": [
+    "푸지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 139,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "푸면서",
+   "variants": [
+    "푸면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 140,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "푸다가",
+   "variants": [
+    "푸다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 141,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "푸게",
+   "variants": [
+    "푸게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 142,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "푸러",
+   "variants": [
+    "푸러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 143,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "푸려고",
+   "variants": [
+    "푸려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 144,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "푸거나",
+   "variants": [
+    "푸거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 145,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "푸지",
+   "variants": [
+    "푸지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 146,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "푸던",
+   "variants": [
+    "푸던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 147,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "푸는",
+   "variants": [
+    "푸는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 148,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "푼",
+   "variants": [
+    "푼"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 149,
+   "lemma": "푸다",
+   "pos": "verb",
+   "description": "푸다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "푸는데",
+   "variants": [
+    "푸는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 150,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "배워서",
+   "variants": [
+    "배워서",
+    "배우어서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 151,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "배워야",
+   "variants": [
+    "배워야",
+    "배우어야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 152,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "배우니까",
+   "variants": [
+    "배우니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 153,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "배우지만",
+   "variants": [
+    "배우지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 154,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "배우면서",
+   "variants": [
+    "배우면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 155,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "배우다가",
+   "variants": [
+    "배우다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 156,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "배우게",
+   "variants": [
+    "배우게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 157,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "배우러",
+   "variants": [
+    "배우러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 158,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "배우려고",
+   "variants": [
+    "배우려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 159,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "배우거나",
+   "variants": [
+    "배우거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 160,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "배우지",
+   "variants": [
+    "배우지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 161,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "배우던",
+   "variants": [
+    "배우던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 162,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "배우는",
+   "variants": [
+    "배우는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 163,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "배운",
+   "variants": [
+    "배운"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 164,
+   "lemma": "배우다",
+   "pos": "verb",
+   "description": "배우다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "배우는데",
+   "variants": [
+    "배우는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 165,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "돼서",
+   "variants": [
+    "돼서",
+    "되어서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 166,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "돼야",
+   "variants": [
+    "돼야",
+    "되어야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 167,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "되니까",
+   "variants": [
+    "되니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 168,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "되지만",
+   "variants": [
+    "되지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 169,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "되면서",
+   "variants": [
+    "되면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 170,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "되다가",
+   "variants": [
+    "되다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 171,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "되게",
+   "variants": [
+    "되게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 172,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 목적 연결어미 -(으)러",
+   "spec": {
+    "api": "nonFinite",
+    "id": "reoPurpose"
+   },
+   "form": "되러",
+   "variants": [
+    "되러"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 173,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 의도 연결어미 -(으)려고",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ryeogo"
+   },
+   "form": "되려고",
+   "variants": [
+    "되려고"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 174,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "되거나",
+   "variants": [
+    "되거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 175,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "되지",
+   "variants": [
+    "되지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 176,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "되던",
+   "variants": [
+    "되던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 177,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "되는",
+   "variants": [
+    "되는"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 178,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 과거 관형사형 -(으)ㄴ (동사)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPast"
+   },
+   "form": "된",
+   "variants": [
+    "된"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 179,
+   "lemma": "되다",
+   "pos": "verb",
+   "description": "되다 (동사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "되는데",
+   "variants": [
+    "되는데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 180,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "그래서",
+   "variants": [
+    "그래서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 181,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "그래야",
+   "variants": [
+    "그래야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 182,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "그러니까",
+   "variants": [
+    "그러니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 183,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "그렇지만",
+   "variants": [
+    "그렇지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 184,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "그러면서",
+   "variants": [
+    "그러면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 185,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "그렇다가",
+   "variants": [
+    "그렇다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 186,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "그렇게",
+   "variants": [
+    "그렇게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 187,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "그렇거나",
+   "variants": [
+    "그렇거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 188,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "그렇지",
+   "variants": [
+    "그렇지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 189,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "그렇던",
+   "variants": [
+    "그렇던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 190,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "그런",
+   "variants": [
+    "그런"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 191,
+   "lemma": "그렇다",
+   "pos": "adjective",
+   "description": "그렇다 (형용사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "그런데",
+   "variants": [
+    "그런데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 192,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "달라서",
+   "variants": [
+    "달라서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 193,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "달라야",
+   "variants": [
+    "달라야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 194,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "다르니까",
+   "variants": [
+    "다르니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 195,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "다르지만",
+   "variants": [
+    "다르지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 196,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "다르면서",
+   "variants": [
+    "다르면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 197,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "다르다가",
+   "variants": [
+    "다르다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 198,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "다르게",
+   "variants": [
+    "다르게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 199,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "다르거나",
+   "variants": [
+    "다르거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 200,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "다르지",
+   "variants": [
+    "다르지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 201,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "다르던",
+   "variants": [
+    "다르던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 202,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "다른",
+   "variants": [
+    "다른"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 203,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "다른데",
+   "variants": [
+    "다른데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 204,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "좋아서",
+   "variants": [
+    "좋아서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 205,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "좋아야",
+   "variants": [
+    "좋아야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 206,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "좋으니까",
+   "variants": [
+    "좋으니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 207,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "좋지만",
+   "variants": [
+    "좋지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 208,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "좋으면서",
+   "variants": [
+    "좋으면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 209,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "좋다가",
+   "variants": [
+    "좋다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 210,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "좋게",
+   "variants": [
+    "좋게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 211,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "좋거나",
+   "variants": [
+    "좋거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 212,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "좋지",
+   "variants": [
+    "좋지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 213,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "좋던",
+   "variants": [
+    "좋던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 214,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "좋은",
+   "variants": [
+    "좋은"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 215,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "좋은데",
+   "variants": [
+    "좋은데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 216,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 연결어미 -아/어서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "seo"
+   },
+   "form": "커서",
+   "variants": [
+    "커서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 217,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 연결어미 -아/어야",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ya"
+   },
+   "form": "커야",
+   "variants": [
+    "커야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 218,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 연결어미 -(으)니까",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nikka"
+   },
+   "form": "크니까",
+   "variants": [
+    "크니까"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 219,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 연결어미 -지만",
+   "spec": {
+    "api": "nonFinite",
+    "id": "jiman"
+   },
+   "form": "크지만",
+   "variants": [
+    "크지만"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 220,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 연결어미 -(으)면서",
+   "spec": {
+    "api": "nonFinite",
+    "id": "myeonseo"
+   },
+   "form": "크면서",
+   "variants": [
+    "크면서"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 221,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 연결어미 -다가",
+   "spec": {
+    "api": "nonFinite",
+    "id": "daga"
+   },
+   "form": "크다가",
+   "variants": [
+    "크다가"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 222,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 부사형 어미 -게",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ge"
+   },
+   "form": "크게",
+   "variants": [
+    "크게"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 223,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 연결어미 -거나",
+   "spec": {
+    "api": "nonFinite",
+    "id": "geona"
+   },
+   "form": "크거나",
+   "variants": [
+    "크거나"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 224,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 보조적 연결어미 -지 (부정문의 -지)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "ji"
+   },
+   "form": "크지",
+   "variants": [
+    "크지"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 225,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 회상 관형사형 어미 -던",
+   "spec": {
+    "api": "nonFinite",
+    "id": "deon"
+   },
+   "form": "크던",
+   "variants": [
+    "크던"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 226,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 현재 관형사형 (동사는 -는, 형용사는 -(으)ㄴ)",
+   "spec": {
+    "api": "nonFinite",
+    "id": "adnominalPresent"
+   },
+   "form": "큰",
+   "variants": [
+    "큰"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 227,
+   "lemma": "크다",
+   "pos": "adjective",
+   "description": "크다 (형용사) + 배경 제시 연결어미 -는데/-(으)ㄴ데",
+   "spec": {
+    "api": "nonFinite",
+    "id": "nde"
+   },
+   "form": "큰데",
+   "variants": [
+    "큰데"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 228,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가십니다",
+   "variants": [
+    "가십니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 229,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가셨습니다",
+   "variants": [
+    "가셨습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 230,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가실 겁니다",
+   "variants": [
+    "가실 겁니다",
+    "가실 것입니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 231,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가시겠습니다",
+   "variants": [
+    "가시겠습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 232,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "가십시오",
+   "variants": [
+    "가십시오"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 233,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가세요",
+   "variants": [
+    "가세요",
+    "가셔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 234,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가셨어요",
+   "variants": [
+    "가셨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 235,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가실 거예요",
+   "variants": [
+    "가실 거예요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 236,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가시겠어요",
+   "variants": [
+    "가시겠어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 237,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "가세요",
+   "variants": [
+    "가세요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 238,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가셔",
+   "variants": [
+    "가셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 239,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가셨어",
+   "variants": [
+    "가셨어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 240,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가실 거야",
+   "variants": [
+    "가실 거야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 241,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "가시겠어",
+   "variants": [
+    "가시겠어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 242,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "가셔",
+   "variants": [
+    "가셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 243,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으십니다",
+   "variants": [
+    "들으십니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 244,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으셨습니다",
+   "variants": [
+    "들으셨습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 245,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으실 겁니다",
+   "variants": [
+    "들으실 겁니다",
+    "들으실 것입니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 246,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으시겠습니다",
+   "variants": [
+    "들으시겠습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 247,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "들으십시오",
+   "variants": [
+    "들으십시오"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 248,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으세요",
+   "variants": [
+    "들으세요",
+    "들으셔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 249,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으셨어요",
+   "variants": [
+    "들으셨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 250,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으실 거예요",
+   "variants": [
+    "들으실 거예요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 251,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으시겠어요",
+   "variants": [
+    "들으시겠어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 252,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "들으세요",
+   "variants": [
+    "들으세요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 253,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으셔",
+   "variants": [
+    "들으셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 254,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으셨어",
+   "variants": [
+    "들으셨어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 255,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으실 거야",
+   "variants": [
+    "들으실 거야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 256,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "들으시겠어",
+   "variants": [
+    "들으시겠어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 257,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "들으셔",
+   "variants": [
+    "들으셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 258,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사십니다",
+   "variants": [
+    "사십니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 259,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사셨습니다",
+   "variants": [
+    "사셨습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 260,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사실 겁니다",
+   "variants": [
+    "사실 겁니다",
+    "사실 것입니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 261,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사시겠습니다",
+   "variants": [
+    "사시겠습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 262,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "사십시오",
+   "variants": [
+    "사십시오"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 263,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사세요",
+   "variants": [
+    "사세요",
+    "사셔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 264,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사셨어요",
+   "variants": [
+    "사셨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 265,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사실 거예요",
+   "variants": [
+    "사실 거예요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 266,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사시겠어요",
+   "variants": [
+    "사시겠어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 267,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "사세요",
+   "variants": [
+    "사세요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 268,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사셔",
+   "variants": [
+    "사셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 269,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사셨어",
+   "variants": [
+    "사셨어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 270,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사실 거야",
+   "variants": [
+    "사실 거야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 271,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "사시겠어",
+   "variants": [
+    "사시겠어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 272,
+   "lemma": "살다",
+   "pos": "verb",
+   "description": "살다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "사셔",
+   "variants": [
+    "사셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 273,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우십니다",
+   "variants": [
+    "도우십니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 274,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우셨습니다",
+   "variants": [
+    "도우셨습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 275,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우실 겁니다",
+   "variants": [
+    "도우실 겁니다",
+    "도우실 것입니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 276,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우시겠습니다",
+   "variants": [
+    "도우시겠습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 277,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "도우십시오",
+   "variants": [
+    "도우십시오"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 278,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우세요",
+   "variants": [
+    "도우세요",
+    "도우셔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 279,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우셨어요",
+   "variants": [
+    "도우셨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 280,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우실 거예요",
+   "variants": [
+    "도우실 거예요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 281,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우시겠어요",
+   "variants": [
+    "도우시겠어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 282,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "도우세요",
+   "variants": [
+    "도우세요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 283,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우셔",
+   "variants": [
+    "도우셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 284,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우셨어",
+   "variants": [
+    "도우셨어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 285,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우실 거야",
+   "variants": [
+    "도우실 거야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 286,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "도우시겠어",
+   "variants": [
+    "도우시겠어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 287,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "도우셔",
+   "variants": [
+    "도우셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 288,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하십니다",
+   "variants": [
+    "하십니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 289,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하셨습니다",
+   "variants": [
+    "하셨습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 290,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하실 겁니다",
+   "variants": [
+    "하실 겁니다",
+    "하실 것입니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 291,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하시겠습니다",
+   "variants": [
+    "하시겠습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 292,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "하십시오",
+   "variants": [
+    "하십시오"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 293,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하세요",
+   "variants": [
+    "하세요",
+    "하셔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 294,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하셨어요",
+   "variants": [
+    "하셨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 295,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하실 거예요",
+   "variants": [
+    "하실 거예요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 296,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하시겠어요",
+   "variants": [
+    "하시겠어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 297,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "하세요",
+   "variants": [
+    "하세요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 298,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하셔",
+   "variants": [
+    "하셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 299,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하셨어",
+   "variants": [
+    "하셨어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 300,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하실 거야",
+   "variants": [
+    "하실 거야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 301,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "하시겠어",
+   "variants": [
+    "하시겠어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 302,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "하셔",
+   "variants": [
+    "하셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 303,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드십니다",
+   "variants": [
+    "드십니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 304,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드셨습니다",
+   "variants": [
+    "드셨습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 305,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드실 겁니다",
+   "variants": [
+    "드실 겁니다",
+    "드실 것입니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 306,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드시겠습니다",
+   "variants": [
+    "드시겠습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 307,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "드십시오",
+   "variants": [
+    "드십시오"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 308,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드세요",
+   "variants": [
+    "드세요",
+    "드셔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 309,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드셨어요",
+   "variants": [
+    "드셨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 310,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드실 거예요",
+   "variants": [
+    "드실 거예요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 311,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드시겠어요",
+   "variants": [
+    "드시겠어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 312,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "드세요",
+   "variants": [
+    "드세요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 313,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드셔",
+   "variants": [
+    "드셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 314,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드셨어",
+   "variants": [
+    "드셨어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 315,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드실 거야",
+   "variants": [
+    "드실 거야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 316,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "드시겠어",
+   "variants": [
+    "드시겠어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 317,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "드셔",
+   "variants": [
+    "드셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 318,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무십니다",
+   "variants": [
+    "주무십니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 319,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무셨습니다",
+   "variants": [
+    "주무셨습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 320,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무실 겁니다",
+   "variants": [
+    "주무실 겁니다",
+    "주무실 것입니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 321,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무시겠습니다",
+   "variants": [
+    "주무시겠습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 322,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "주무십시오",
+   "variants": [
+    "주무십시오"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 323,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무세요",
+   "variants": [
+    "주무세요",
+    "주무셔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 324,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무셨어요",
+   "variants": [
+    "주무셨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 325,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무실 거예요",
+   "variants": [
+    "주무실 거예요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 326,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무시겠어요",
+   "variants": [
+    "주무시겠어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 327,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "주무세요",
+   "variants": [
+    "주무세요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 328,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무셔",
+   "variants": [
+    "주무셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 329,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무셨어",
+   "variants": [
+    "주무셨어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 330,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무실 거야",
+   "variants": [
+    "주무실 거야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 331,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "주무시겠어",
+   "variants": [
+    "주무시겠어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 332,
+   "lemma": "자다",
+   "pos": "verb",
+   "description": "자다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "주무셔",
+   "variants": [
+    "주무셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 333,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계십니다",
+   "variants": [
+    "계십니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 334,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계셨습니다",
+   "variants": [
+    "계셨습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 335,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계실 겁니다",
+   "variants": [
+    "계실 겁니다",
+    "계실 것입니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 336,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계시겠습니다",
+   "variants": [
+    "계시겠습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 337,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 합쇼체(합니다체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "hapsyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "계십시오",
+   "variants": [
+    "계십시오"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 338,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계세요",
+   "variants": [
+    "계세요",
+    "계셔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 339,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계셨어요",
+   "variants": [
+    "계셨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 340,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계실 거예요",
+   "variants": [
+    "계실 거예요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 341,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계시겠어요",
+   "variants": [
+    "계시겠어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 342,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 해요체 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "haeyo",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "계세요",
+   "variants": [
+    "계세요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 343,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 현재 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "present",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계셔",
+   "variants": [
+    "계셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 344,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 과거 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "past",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계셨어",
+   "variants": [
+    "계셨어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 345,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 미래(-(으)ㄹ 거) 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "future",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계실 거야",
+   "variants": [
+    "계실 거야"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 346,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) -겠- 평서형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "tense": "suppositive",
+    "type": "declarative",
+    "honorific": true
+   },
+   "form": "계시겠어",
+   "variants": [
+    "계시겠어"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 347,
+   "lemma": "있다",
+   "pos": "verb",
+   "description": "있다 (동사) + 주체 높임 -(으)시- (어휘적 높임말이 있으면 그것 사용), 반말(해체) 명령형",
+   "spec": {
+    "api": "cell",
+    "register": "banmal",
+    "type": "imperative",
+    "honorific": true
+   },
+   "form": "계셔",
+   "variants": [
+    "계셔"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 348,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 긴 부정 -지 않다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiAnta",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "먹지 않아요",
+   "variants": [
+    "먹지 않아요",
+    "먹지않아요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 349,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 긴 부정 -지 않다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiAnta",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "하지 않았어요",
+   "variants": [
+    "하지 않았어요",
+    "하지않았어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 350,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 긴 부정 -지 않다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiAnta",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만들지 않습니다",
+   "variants": [
+    "만들지 않습니다",
+    "만들지않습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 351,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 긴 부정 -지 않다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiAnta",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "쓰지 않는다",
+   "variants": [
+    "쓰지 않는다",
+    "쓰지않는다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 352,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 능력 부정 -지 못하다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiMothada",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "가지 못했어요",
+   "variants": [
+    "가지 못했어요",
+    "가지못했어요",
+    "가지 못하였어요",
+    "가지못하였어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 353,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 능력 부정 -지 못하다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiMothada",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "듣지 못합니다",
+   "variants": [
+    "듣지 못합니다",
+    "듣지못합니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 354,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 능력 부정 -지 못하다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiMothada",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "돕지 못한다",
+   "variants": [
+    "돕지 못한다",
+    "돕지못한다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 355,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 능력 부정 -지 못하다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiMothada",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "하지 못해요",
+   "variants": [
+    "하지 못해요",
+    "하지못해요",
+    "하지 못하여요",
+    "하지못하여요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 356,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 금지 -지 말다, 해요체 현재 명령형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "jiMalda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "imperative"
+   },
+   "form": "쓰지 마세요",
+   "variants": [
+    "쓰지 마세요",
+    "쓰지마세요",
+    "쓰지 말아요",
+    "쓰지말아요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 357,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 진행 -고 있다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "goItda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "듣고 있다",
+   "variants": [
+    "듣고 있다",
+    "듣고있다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 358,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 진행 -고 있다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "goItda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "먹고 있어요",
+   "variants": [
+    "먹고 있어요",
+    "먹고있어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 359,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 진행 -고 있다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "goItda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "하고 있었어요",
+   "variants": [
+    "하고 있었어요",
+    "하고있었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 360,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 진행 -고 있다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "goItda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만들고 있습니다",
+   "variants": [
+    "만들고 있습니다",
+    "만들고있습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 361,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 희망 -고 싶다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "goSipda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "가고 싶었어요",
+   "variants": [
+    "가고 싶었어요",
+    "가고싶었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 362,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 희망 -고 싶다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "goSipda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "듣고 싶습니다",
+   "variants": [
+    "듣고 싶습니다",
+    "듣고싶습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 363,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 희망 -고 싶다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "goSipda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "돕고 싶다",
+   "variants": [
+    "돕고 싶다",
+    "돕고싶다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 364,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 시도 -아/어 보다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoBoda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "먹어 봤어요",
+   "variants": [
+    "먹어 봤어요",
+    "먹어봤어요",
+    "먹어 보았어요",
+    "먹어보았어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 365,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 시도 -아/어 보다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoBoda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "해 봅니다",
+   "variants": [
+    "해 봅니다",
+    "해봅니다",
+    "하여 봅니다",
+    "하여봅니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 366,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 시도 -아/어 보다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoBoda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만들어 본다",
+   "variants": [
+    "만들어 본다",
+    "만들어본다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 367,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 시도 -아/어 보다, 해요체 현재 명령형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoBoda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "imperative"
+   },
+   "form": "써 보세요",
+   "variants": [
+    "써 보세요",
+    "써보세요",
+    "써 봐요",
+    "써봐요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 368,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 수혜 -아/어 주다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoJuda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "써 줘요",
+   "variants": [
+    "써 줘요",
+    "써줘요",
+    "써 주어요",
+    "써주어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 369,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 수혜 -아/어 주다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoJuda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "가 줍니다",
+   "variants": [
+    "가 줍니다",
+    "가줍니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 370,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 수혜 -아/어 주다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoJuda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "들어 준다",
+   "variants": [
+    "들어 준다",
+    "들어준다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 371,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 수혜 -아/어 주다, 해요체 현재 명령형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoJuda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "imperative"
+   },
+   "form": "도와 주세요",
+   "variants": [
+    "도와 주세요",
+    "도와주세요",
+    "도와 줘요",
+    "도와줘요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 372,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 수혜 겸양 -아/어 드리다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoDeurida",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "먹어 드립니다",
+   "variants": [
+    "먹어 드립니다",
+    "먹어드립니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 373,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 수혜 겸양 -아/어 드리다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoDeurida",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "해 드린다",
+   "variants": [
+    "해 드린다",
+    "해드린다",
+    "하여 드린다",
+    "하여드린다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 374,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 수혜 겸양 -아/어 드리다, 해요체 현재 명령형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoDeurida",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "imperative"
+   },
+   "form": "만들어 드리세요",
+   "variants": [
+    "만들어 드리세요",
+    "만들어드리세요",
+    "만들어 드려요",
+    "만들어드려요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 375,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 의무 -아/어야 하다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoyaHada",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "달라야 합니다",
+   "variants": [
+    "달라야 합니다",
+    "달라야합니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 376,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 의무 -아/어야 하다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoyaHada",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "가야 한다",
+   "variants": [
+    "가야 한다",
+    "가야한다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 377,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 의무 -아/어야 하다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoyaHada",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "좋아야 해요",
+   "variants": [
+    "좋아야 해요",
+    "좋아야해요",
+    "좋아야 하여요",
+    "좋아야하여요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 378,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 의무 -아/어야 하다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoyaHada",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "먹어야 했어요",
+   "variants": [
+    "먹어야 했어요",
+    "먹어야했어요",
+    "먹어야 하였어요",
+    "먹어야하였어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 379,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 의무 -아/어야 되다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoyaDoeda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "먹어야 된다",
+   "variants": [
+    "먹어야 된다",
+    "먹어야된다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 380,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 의무 -아/어야 되다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoyaDoeda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "써야 돼요",
+   "variants": [
+    "써야 돼요",
+    "써야돼요",
+    "써야 되어요",
+    "써야되어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 381,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 의무 -아/어야 되다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoyaDoeda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "달라야 됐어요",
+   "variants": [
+    "달라야 됐어요",
+    "달라야됐어요",
+    "달라야 되었어요",
+    "달라야되었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 382,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 의무 -아/어야 되다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoyaDoeda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "가야 됩니다",
+   "variants": [
+    "가야 됩니다",
+    "가야됩니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 383,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 허락 -아/어도 되다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEodoDoeda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "도와도 돼요",
+   "variants": [
+    "도와도 돼요",
+    "도와도 되어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 384,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 허락 -아/어도 되다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEodoDoeda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "좋아도 됐어요",
+   "variants": [
+    "좋아도 됐어요",
+    "좋아도 되었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 385,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 허락 -아/어도 되다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEodoDoeda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "먹어도 됩니다",
+   "variants": [
+    "먹어도 됩니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 386,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 허락 -아/어도 되다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEodoDoeda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "해도 된다",
+   "variants": [
+    "해도 된다",
+    "하여도 된다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 387,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 충분 조건 -(으)면 되다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "myeonDoeda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만들면 돼요",
+   "variants": [
+    "만들면 돼요",
+    "만들면돼요",
+    "만들면 되어요",
+    "만들면되어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 388,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 충분 조건 -(으)면 되다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "myeonDoeda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "쓰면 됐어요",
+   "variants": [
+    "쓰면 됐어요",
+    "쓰면됐어요",
+    "쓰면 되었어요",
+    "쓰면되었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 389,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 충분 조건 -(으)면 되다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "myeonDoeda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "다르면 됩니다",
+   "variants": [
+    "다르면 됩니다",
+    "다르면됩니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 390,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 충분 조건 -(으)면 되다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "myeonDoeda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "가면 된다",
+   "variants": [
+    "가면 된다",
+    "가면된다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 391,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 금지 -(으)면 안 되다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "myeonAnDoeda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "들으면 안 돼요",
+   "variants": [
+    "들으면 안 돼요",
+    "들으면 안 되어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 392,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 금지 -(으)면 안 되다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "myeonAnDoeda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "도우면 안 됐어요",
+   "variants": [
+    "도우면 안 됐어요",
+    "도우면 안 되었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 393,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 금지 -(으)면 안 되다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "myeonAnDoeda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "좋으면 안 됩니다",
+   "variants": [
+    "좋으면 안 됩니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 394,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 금지 -(으)면 안 되다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "myeonAnDoeda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "먹으면 안 된다",
+   "variants": [
+    "먹으면 안 된다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 395,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 가능 -(으)ㄹ 수 있다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulSuItda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "만들 수 있었어요",
+   "variants": [
+    "만들 수 있었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 396,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 가능 -(으)ㄹ 수 있다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulSuItda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "쓸 수 있습니다",
+   "variants": [
+    "쓸 수 있습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 397,
+   "lemma": "다르다",
+   "pos": "adjective",
+   "description": "다르다 (형용사) + 가능 -(으)ㄹ 수 있다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulSuItda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "다를 수 있다",
+   "variants": [
+    "다를 수 있다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 398,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 가능 -(으)ㄹ 수 있다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulSuItda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "도울 수 있어요",
+   "variants": [
+    "도울 수 있어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 399,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 불가능 -(으)ㄹ 수 없다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulSuEopda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "도울 수 없습니다",
+   "variants": [
+    "도울 수 없습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 400,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 불가능 -(으)ㄹ 수 없다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulSuEopda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "좋을 수 없다",
+   "variants": [
+    "좋을 수 없다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 401,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 불가능 -(으)ㄹ 수 없다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulSuEopda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만들 수 없어요",
+   "variants": [
+    "만들 수 없어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 402,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 불가능 -(으)ㄹ 수 없다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulSuEopda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "쓸 수 없었어요",
+   "variants": [
+    "쓸 수 없었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 403,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 능숙 -(으)ㄹ 줄 알다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulJulAlda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "쓸 줄 안다",
+   "variants": [
+    "쓸 줄 안다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 404,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 능숙 -(으)ㄹ 줄 알다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulJulAlda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "들을 줄 알아요",
+   "variants": [
+    "들을 줄 알아요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 405,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 능숙 -(으)ㄹ 줄 알다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulJulAlda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "도울 줄 알았어요",
+   "variants": [
+    "도울 줄 알았어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 406,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 미숙 -(으)ㄹ 줄 모르다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulJulMoreuda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "할 줄 몰라요",
+   "variants": [
+    "할 줄 몰라요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 407,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 미숙 -(으)ㄹ 줄 모르다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulJulMoreuda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "만들 줄 몰랐어요",
+   "variants": [
+    "만들 줄 몰랐어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 408,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 미숙 -(으)ㄹ 줄 모르다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eulJulMoreuda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "쓸 줄 모릅니다",
+   "variants": [
+    "쓸 줄 모릅니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 409,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 피동적 변화 -게 되다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "geDoeda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "가게 돼요",
+   "variants": [
+    "가게 돼요",
+    "가게돼요",
+    "가게 되어요",
+    "가게되어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 410,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 피동적 변화 -게 되다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "geDoeda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "듣게 됐어요",
+   "variants": [
+    "듣게 됐어요",
+    "듣게됐어요",
+    "듣게 되었어요",
+    "듣게되었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 411,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 피동적 변화 -게 되다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "geDoeda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "돕게 됩니다",
+   "variants": [
+    "돕게 됩니다",
+    "돕게됩니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 412,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 피동적 변화 -게 되다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "geDoeda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "좋게 된다",
+   "variants": [
+    "좋게 된다",
+    "좋게된다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 413,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 상태 변화 -아/어지다 (붙여 씀), 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoJida",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "먹어져요",
+   "variants": [
+    "먹어져요",
+    "먹어지어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 414,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 상태 변화 -아/어지다 (붙여 씀), 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoJida",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "해졌어요",
+   "variants": [
+    "해졌어요",
+    "해지었어요",
+    "하여졌어요",
+    "하여지었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 415,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 상태 변화 -아/어지다 (붙여 씀), 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoJida",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만들어집니다",
+   "variants": [
+    "만들어집니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 416,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 상태 변화 -아/어지다 (붙여 씀), 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoJida",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "써진다",
+   "variants": [
+    "써진다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 417,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 결과 지속 -아/어 있다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoItda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "가 있었어요",
+   "variants": [
+    "가 있었어요",
+    "가있었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 418,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 결과 지속 -아/어 있다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoItda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "들어 있습니다",
+   "variants": [
+    "들어 있습니다",
+    "들어있습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 419,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 결과 지속 -아/어 있다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoItda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "도와 있다",
+   "variants": [
+    "도와 있다",
+    "도와있다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 420,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 결과 지속 -아/어 있다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoItda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "해 있어요",
+   "variants": [
+    "해 있어요",
+    "해있어요",
+    "하여 있어요",
+    "하여있어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 421,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 결과 유지 -아/어 놓다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoNota",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "해 놓습니다",
+   "variants": [
+    "해 놓습니다",
+    "해놓습니다",
+    "하여 놓습니다",
+    "하여놓습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 422,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 결과 유지 -아/어 놓다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoNota",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만들어 놓는다",
+   "variants": [
+    "만들어 놓는다",
+    "만들어놓는다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 423,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 결과 유지 -아/어 놓다, 해요체 현재 명령형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoNota",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "imperative"
+   },
+   "form": "써 놓으세요",
+   "variants": [
+    "써 놓으세요",
+    "써놓으세요",
+    "써 놓아요",
+    "써놓아요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 424,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 결과 유지 -아/어 놓다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoNota",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "가 놓아요",
+   "variants": [
+    "가 놓아요",
+    "가놓아요",
+    "가 놔요",
+    "가놔요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 425,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 결과 유지 -아/어 놓다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "aEoNota",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "들어 놓았어요",
+   "variants": [
+    "들어 놓았어요",
+    "들어놓았어요",
+    "들어 놨어요",
+    "들어놨어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 426,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 경험 -(으)ㄴ 적이 있다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eunJeogiItda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "들은 적이 있다",
+   "variants": [
+    "들은 적이 있다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 427,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 경험 -(으)ㄴ 적이 있다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eunJeogiItda",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "먹은 적이 있어요",
+   "variants": [
+    "먹은 적이 있어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 428,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 경험 -(으)ㄴ 적이 있다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eunJeogiItda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "한 적이 있었어요",
+   "variants": [
+    "한 적이 있었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 429,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 경험 -(으)ㄴ 적이 있다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eunJeogiItda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만든 적이 있습니다",
+   "variants": [
+    "만든 적이 있습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 430,
+   "lemma": "가다",
+   "pos": "verb",
+   "description": "가다 (동사) + 무경험 -(으)ㄴ 적이 없다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eunJeogiEopda",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "간 적이 없었어요",
+   "variants": [
+    "간 적이 없었어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 431,
+   "lemma": "듣다",
+   "pos": "verb",
+   "description": "듣다 (동사) + 무경험 -(으)ㄴ 적이 없다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eunJeogiEopda",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "들은 적이 없습니다",
+   "variants": [
+    "들은 적이 없습니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 432,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 무경험 -(으)ㄴ 적이 없다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "eunJeogiEopda",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "도운 적이 없다",
+   "variants": [
+    "도운 적이 없다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 433,
+   "lemma": "돕다",
+   "pos": "verb",
+   "description": "돕다 (동사) + 지시/다짐 -도록 하다, 반말(해체) 현재 청유형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "dorokHada",
+    "register": "banmal",
+    "tense": "present",
+    "type": "propositive"
+   },
+   "form": "돕도록 하자",
+   "variants": [
+    "돕도록 하자",
+    "돕도록하자"
+   ],
+   "verification": "design-difference-adjudicated",
+   "note": "blind gave the bare 해체 suggestion (돕도록 해); the engine grades the explicit -자 propositive (돕도록 하자) — the same documented design difference as the dongsa \"Suggestions informal low\" skip in oracle.test.ts. Engine kept.",
+   "blindAnswer": "돕도록 해"
+  },
+  {
+   "idx": 434,
+   "lemma": "좋다",
+   "pos": "adjective",
+   "description": "좋다 (형용사) + 지시/다짐 -도록 하다, 해요체 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "dorokHada",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "좋도록 해요",
+   "variants": [
+    "좋도록 해요",
+    "좋도록해요",
+    "좋도록 하여요",
+    "좋도록하여요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 435,
+   "lemma": "먹다",
+   "pos": "verb",
+   "description": "먹다 (동사) + 지시/다짐 -도록 하다, 해요체 과거 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "dorokHada",
+    "register": "haeyo",
+    "tense": "past",
+    "type": "declarative"
+   },
+   "form": "먹도록 했어요",
+   "variants": [
+    "먹도록 했어요",
+    "먹도록했어요",
+    "먹도록 하였어요",
+    "먹도록하였어요"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 436,
+   "lemma": "하다",
+   "pos": "verb",
+   "description": "하다 (동사) + 지시/다짐 -도록 하다, 합쇼체(합니다체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "dorokHada",
+    "register": "hapsyo",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "하도록 합니다",
+   "variants": [
+    "하도록 합니다",
+    "하도록합니다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 437,
+   "lemma": "만들다",
+   "pos": "verb",
+   "description": "만들다 (동사) + 지시/다짐 -도록 하다, 한다체(기본체) 현재 평서형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "dorokHada",
+    "register": "plain",
+    "tense": "present",
+    "type": "declarative"
+   },
+   "form": "만들도록 한다",
+   "variants": [
+    "만들도록 한다",
+    "만들도록한다"
+   ],
+   "verification": "blind-agreed"
+  },
+  {
+   "idx": 438,
+   "lemma": "쓰다",
+   "pos": "verb",
+   "description": "쓰다 (동사) + 지시/다짐 -도록 하다, 해요체 현재 명령형 (시제·문형은 보조 용언에)",
+   "spec": {
+    "api": "compose",
+    "construction": "dorokHada",
+    "register": "haeyo",
+    "tense": "present",
+    "type": "imperative"
+   },
+   "form": "쓰도록 하세요",
+   "variants": [
+    "쓰도록 하세요",
+    "쓰도록하세요",
+    "쓰도록 해요",
+    "쓰도록해요"
+   ],
+   "verification": "blind-agreed"
+  }
+ ]
+}
