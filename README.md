@@ -5,6 +5,8 @@ the [App Store](https://apps.apple.com/id/app/id6805759489) and
 [Google Play](https://play.google.com/store/apps/details?id=com.dodamkorean.app), with a web
 storefront at [dodamkorean.com](https://dodamkorean.com), and it has paying customers.
 
+Built by **Jonathan Dharmawan** · [LinkedIn](https://www.linkedin.com/in/jonathan-dharmawan-57787330a/)
+
 This repository is a **showcase**: a selection from the private codebase, chosen to show how the
 product is engineered. The full product also includes the mobile app, the API server, and the
 course content, which stay private.
